@@ -1,0 +1,11 @@
+<mvc:View controllerName="anteric.proj.projectodata.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    <List id="list" items="{/Products}">
+      <items>
+         <StandardListItem  title="{Name}"></StandardListItem>
+      </items>
+    </List>
+    </Page>
+</mvc:View>
