@@ -43,6 +43,9 @@
                                 <Label text="Gate Pass No"/>
                                 <Input value="{GatePassNo}"/>
 
+                                <Label text="Gate Pass No1"/>
+                                <Input value="{GatePassNo1}"/>
+
                             </f:SimpleForm>
 
                         </uxap:blocks>
